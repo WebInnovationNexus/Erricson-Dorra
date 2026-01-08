@@ -45,11 +45,11 @@ export const Footer = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="h-4 w-4 text-primary" />
-                <span>+27 21 123 4567</span>
+                <span>+27 76 039 0570</span>
               </div>
               <div className="flex items-center gap-3">
                 <MapPin className="h-4 w-4 text-primary" />
-                <span>Cape Town, South Africa</span>
+                <span>Durban, South Africa</span>
               </div>
             </div>
           </div>
@@ -119,10 +119,7 @@ export const Footer = () => {
           </p>
           <div className="flex items-center gap-6">
             <span className="font-body text-xs text-muted-foreground tracking-wide">
-              Privacy Policy
-            </span>
-            <span className="font-body text-xs text-muted-foreground tracking-wide">
-              Terms of Service
+              Designed by <a href="https://webinnovationnexus.com" target="_blank" className="hover:text-primary">Web Innovation Nexus</a>
             </span>
           </div>
         </div>

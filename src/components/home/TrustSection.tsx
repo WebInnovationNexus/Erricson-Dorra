@@ -15,12 +15,7 @@ const trustFeatures = [
   {
     icon: Truck,
     title: 'Global Shipping',
-    description: 'Insured delivery worldwide',
-  },
-  {
-    icon: Award,
-    title: 'Authenticity Guaranteed',
-    description: 'Certificate with every purchase',
+    description: 'Delivery worldwide via Global Express',
   },
 ];
 

@@ -14,12 +14,12 @@ const contactInfo = [
   {
     icon: Phone,
     title: 'Phone',
-    details: '+27 21 123 4567',
+    details: '+27 76 039 0570',
   },
   {
     icon: MapPin,
     title: 'Address',
-    details: '123 Luxury Lane, V&A Waterfront',
+    details: 'KZN, Durban, South Africa',
   },
   {
     icon: Clock,

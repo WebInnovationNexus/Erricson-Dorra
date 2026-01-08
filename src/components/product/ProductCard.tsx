@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ShoppingBag, Check } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Product, formatPrice } from '@/data/products';
 import { useCart } from '@/context/CartContext';
@@ -22,8 +23,9 @@ export const ProductCard = ({ product }: ProductCardProps) => {
   };
 
   return (
-    <div
-      className="group relative"
+    <Link
+      to={`/product/${product.slug}`}
+      className="group relative block"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -85,6 +87,6 @@ export const ProductCard = ({ product }: ProductCardProps) => {
         </h3>
         <p className="font-body text-sm text-primary">{formatPrice(product.price)}</p>
       </div>
-    </div>
+    </Link>
   );
 };

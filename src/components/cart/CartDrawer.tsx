@@ -1,4 +1,5 @@
 import { X, Plus, Minus, ShoppingBag } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { useCart } from '@/context/CartContext';
 import { formatPrice } from '@/data/products';
@@ -105,8 +106,8 @@ export const CartDrawer = () => {
                 </span>
                 <span className="font-display text-lg text-primary">{formatPrice(totalPrice)}</span>
               </div>
-              <Button variant="heroGold" size="lg" className="w-full mb-3">
-                Proceed to Checkout
+              <Button asChild variant="heroGold" size="lg" className="w-full mb-3">
+                <Link to="/checkout" onClick={() => setIsCartOpen(false)}>Proceed to Checkout</Link>
               </Button>
               <Button
                 variant="hero"
